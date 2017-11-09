@@ -11,7 +11,7 @@ Each role maps a component to install.
 - `ombt-client`
 - `ombt-server`
 - `ombt-control`
-- `prometheus
+- `prometheus`
 - `registry`
 - `telegraf`
 
