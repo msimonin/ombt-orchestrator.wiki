@@ -11,10 +11,10 @@ Exchanges
 
 .. code-block:: none
 
-  #exchanges = 8 + 2 + #RPC clients 
+  #exchanges = 8 + 2 + #RPCclients 
 
 
-Rabbit is creating 8 exchanges by default
+RabbitMQ is creating 8 exchanges by default
 - 
 
 Oslo messaging implementations uses different exchanges: 
@@ -34,6 +34,9 @@ One queue per RPC Server is bound to this exchange.
 One queue per RPC Server is bound to this exchange.
 
 
-
 Queues
 ~~~~~~
+
+.. code-block:: none
+
+  #queues = 1(anycast) + #RPCservers(unicast) + #RPCservers(multicast) + #RPCclients(reply)
