@@ -44,8 +44,8 @@ Queues
 Initial results
 ----------------
 
-parameters : http://enos.irisa.fr/qpid-dispatch-xp/test_case_1/params.json
-raw results : http://enos.irisa.fr/qpid-dispatch-xp/test_case_1
+- parameters : http://enos.irisa.fr/qpid-dispatch-xp/test_case_1/params.json
+- raw results : http://enos.irisa.fr/qpid-dispatch-xp/test_case_1
 
 .. raw:: html
 
