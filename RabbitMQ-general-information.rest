@@ -44,6 +44,6 @@ Queues
 Initial results
 ----------------
 
-- jupyter notebook:  https://nbviewer.jupyter.org/url/enos.irisa.fr/qpid-dispatch-xp/test_case_1/test_case_1.ipynb?flush_cache=true
+- jupyter notebook:  https://nbviewer.jupyter.org/url/enos.irisa.fr/ombt-orchestrator/test_case_1/test_case_1.ipynb
 - parameters : http://enos.irisa.fr/qpid-dispatch-xp/test_case_1/params.json
 - raw results : http://enos.irisa.fr/qpid-dispatch-xp/test_case_1
