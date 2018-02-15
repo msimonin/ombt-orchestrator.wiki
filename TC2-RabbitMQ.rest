@@ -46,4 +46,4 @@ Queues
 * ``#topics``: anycast 
 * ``#servers``: unicast
 * ``#servers``: fanout on each topic group
-* ``#clients``: reply queue.
+* ``#clients``: reply queues.
