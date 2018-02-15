@@ -11,8 +11,9 @@ Exchanges
 
 .. code-block:: none
 
-  #exchanges = 8 + 2 + #RPCclients 
+  #exchanges = 1 + 1 + #RPCclients 
 
+(We don't count the default exchanges created by rabbitmq)
 
 RabbitMQ is creating 8 exchanges by default
 - 
