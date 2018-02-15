@@ -13,9 +13,21 @@ Exchanges
 
 .. code-block:: none
 
-  #exchanges = f(#topics, #servers, #clients)
+  #exchanges = 1 + #topics + #clients
 
+(we omit the default exchanges created by rabbitmq).
 
+- 1: 1 topic exchange for anycast/unicast communication (routing key is used to differentiate between topics)
+```
+topic exchange
+             |---- topic-0 (anycast on topic-0)
+             |---- topic-1
+             |---- ....
+             |---- topic-n
+             |
+             |---- topic-0-server-0 (unicast for server-0 in topic-0)
+             |---- topic-0-server-1 
+```
 Queues
 ~~~~~~
 
