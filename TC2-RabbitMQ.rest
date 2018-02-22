@@ -1,9 +1,7 @@
 Oslo messaging / RabbitMQ
 ==========================
 
-> TODO
-
-General informations gathered by running the framework.
+> TODO General informations gathered by running the framework.
 
 RabbitMQ Resources
 ------------------
@@ -35,7 +33,6 @@ Exchanges
 
 * ``#clients``: #clients direct exchanges used for the replies.
 
-
 Queues
 ~~~~~~
 
@@ -47,3 +44,45 @@ Queues
 * ``#servers``: unicast
 * ``#servers``: fanout on each topic group
 * ``#clients``: reply queues.
+
+Exchanges for controller
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. code-block:: none
+
+  #exchanges = 1 + 7 * #topics 
+
+Without the default exchanges created by rabbitmq
+
+- ``1``: generic controller exchange
+- ``7``: exchanges **per topic**:
+
+.. code-block:: none 
+
+                - client-listener
+                - client-notifier
+                - client-RPCClient
+                - client-RPCServer
+                - 3 replies
+
+Queues for controller
+~~~~~~~~~~~~~~~~~~~~~
+
+.. code-block:: none
+
+  #queues = 11 * #topics
+
+- ``11``: queues **per topic**:
+
+.. code-block:: none
+
+                - client-RPCClient
+                - client-RPCClient-fanout
+                - client-RPCClient-topic
+                - client-RPCServer
+                - client-RPCServer-fanout
+                - client-RPCServer-topic
+                - controller
+                - controller-topic
+                - 3 replies
+                  
